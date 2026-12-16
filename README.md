@@ -2,6 +2,13 @@
 
 URL Shortner is a simple platform that turns long,length url into short and simple url.
 
+**Live Url**
+<a href="">Here....</a>
+
+**Live Preview**
+
+<img src="./pic1.jpg">
+
 **Architecture**
 This project is but on a very simple architecture
 
